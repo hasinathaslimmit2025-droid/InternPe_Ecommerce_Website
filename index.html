@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced E-Commerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1><h1>TrendHive</h1></h1>
+
+  <input type="text" id="search" placeholder="Search products...">
+
+  <div class="header-buttons">
+    <button onclick="toggleDarkMode()">Dark Mode</button>
+    <button onclick="goToCheckout()">
+      Cart (<span id="cart-count">0</span>)
+    </button>
+  </div>
+</header>
+
+<section class="category-section">
+  <button onclick="filterProducts('all')">All</button>
+  <button onclick="filterProducts('electronics')">Electronics</button>
+  <button onclick="filterProducts('fashion')">Fashion</button>
+  <button onclick="filterProducts('shoes')">Shoes</button>
+</section>
+
+<section class="products" id="product-container">
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+
+<div class="login-container">
+  <h2>Welcome Back</h2>
+
+  <input type="email" placeholder="Enter Email" id="email">
+  <input type="password" placeholder="Enter Password" id="password">
+
+  <button onclick="loginUser()">Login</button>
+</div>
+
+<script>
+function loginUser(){
+    let email=document.getElementById('email').value;
+    let password=document.getElementById('password').value;
+
+    if(email!=='' && password!==''){
+        alert('Login Successful');
+        window.location.href='index.html';
+    }else{
+        alert('Please Fill All Fields');
+    }
+}
+</script>
+
+</body>
+</html>

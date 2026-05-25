@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="checkout-container">
+  <h1>Order Submission</h1>
+
+  <input type="text" placeholder="Full Name">
+  <input type="text" placeholder="Address">
+  <input type="text" placeholder="Phone Number">
+
+  <button onclick="submitOrder()">Place Order</button>
+</div>
+
+<script>
+function submitOrder(){
+    alert('Order Submitted Successfully!');
+    localStorage.removeItem('cart');
+    window.location.href='index.html';
+}
+</script>
+
+</body>
+</html>
